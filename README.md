@@ -70,6 +70,10 @@ The rootserver and the KernelSU module both live only in RAM.
 
 ## Quick start — Android app
 
+Prebuilt debug-signed APK:
+[v1.0.0](https://github.com/KrisTHL181/diting-temp-root/releases/download/v1.0.0/DitingTempRoot.apk)
+(SHA-256 `15a627f2808e48a5e50f8e00e098bac56be23e85db22311649e85b58f60440f6`).
+
 ```sh
 git clone https://github.com/KrisTHL181/diting-temp-root.git
 cd diting-temp-root
