@@ -1,0 +1,27 @@
+# build outputs
+tool/build/
+tool/logs/
+logs/
+app/.deps/
+app/build/
+app/assets/
+app/DitingTempRoot.apk
+app/DitingTempRoot.apk.idsig
+
+# generated signing key
+app/debug.keystore
+
+# fetched KernelSU artifacts
+ksu/lkm-*.ko
+.cache/
+
+# local toolchains
+toolchain/
+
+# editor / OS noise
+*.swp
+.DS_Store
+
+# python bytecode
+__pycache__/
+*.pyc

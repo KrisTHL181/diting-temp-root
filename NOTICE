@@ -1,0 +1,26 @@
+Diting Temp Root — CVE-2026-99491 port to the Redmi K50 Ultra (diting)
+Copyright (C) 2026 the diting-temp-root contributors
+License: GPL-2.0-only
+
+This repository is a device-specific derivative of the public CVE-2026-99491
+research:
+
+- The pristine 5.15 reference retained under upstream/CVE-2026-99491 is from
+  https://github.com/woshigenm/CVE-2026-99491 and is licensed GPL-2.0-only.
+- The patched source set in tool/src is generated from that reference, with the
+  6.18 port at https://github.com/Yunnijian/CVE-2026-99491 as the intermediate
+  tree. Both are GPL-2.0-only.
+
+ko_patch.c is Copyright (c) 2026 woshigenm and distributed under the MIT
+License; the MIT terms are recorded in
+upstream/CVE-2026-99491/THIRD_PARTY_NOTICES.md. MIT is compatible with the
+GPL-2.0-only licensing of the rest of this tree.
+
+KernelSU (https://github.com/tiann/KernelSU, GPL-3.0) and Shizuku
+(https://github.com/RikkaApps/Shizuku, Apache-2.0) are fetched from their
+official releases at build time. No KernelSU or Shizuku binaries are committed
+to this repository.
+
+The KernelSU symbol table in ksu/ contains symbol names and link-time addresses
+recovered from the device's own kernel (Linux, GPL-2.0). It contains no
+proprietary firmware or user data.
