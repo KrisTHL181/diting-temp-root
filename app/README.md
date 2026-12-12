@@ -43,6 +43,12 @@ SERIAL=<your-diting-serial>
 adb -s "$SERIAL" install -r -t DitingTempRoot.apk
 ```
 
+Each clean build generates a debug keystore, so an APK built on another
+machine has a different signature. If Android reports
+`INSTALL_FAILED_UPDATE_INCOMPATIBLE`, uninstall the old package first
+(`adb uninstall com.kris.cve99491`); the Shizuku permission then has to be
+granted again, and the Shizuku server restarted so it re-reads the new UID.
+
 HyperOS may refuse with `INSTALL_FAILED_USER_RESTRICTED`. The following
 settings were used on the test device and persisted:
 
