@@ -20,6 +20,10 @@ ported from the public 5.15 reference to this exact 5.10.246 build.
 临时 root，重启失效。首次冷启动直接运行可能 panic，建议开机后等 5–10 分钟；
 SELinux 必须为 Enforcing，失败后先重启，不要在 Permissive 下重试。
 
+> 想把临时 root 适配到自己的设备或不同内核构建？见中文教程
+> [`docs/PORTING.md`](docs/PORTING.md)（含 GitHub issue #1/#2 分析与通用移植
+> 流程及跨内核代际经验）。
+
 ## Status
 
 | Item | Value |
@@ -180,7 +184,7 @@ Screenshot: [`docs/screenshot-success.png`](docs/screenshot-success.png).
 
 ```
 app/                      Android front end (Java, no Gradle)
-docs/                     screenshot
+docs/                     screenshot, Chinese porting tutorial (PORTING.md)
 ksu/                      diting 5.10.246 KernelSU symbol table + report
 port/                     offset profile + static port report
 scripts/fetch-assets.sh   build exp/exp-ksu, fetch official KSU v3.3.1 bits
